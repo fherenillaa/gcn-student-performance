@@ -1,6 +1,10 @@
 # Prediksi Performa Akademik Siswa dengan Graph Convolutional Network
 
 Proyek Graf Sains Data, S1 Sains Data, Universitas Negeri Surabaya (kelas 2023C).
+Fherenilla Anandianus (23031554205)
+Raden Roro Azahra Tzitziliani Foulin (23031554003)
+Fardaniyah Hazhiratul Dzauq (23031554045)
+Novanna Zahrah Zahrani (23031554141) 
 
 Setiap siswa direpresentasikan sebagai simpul dalam graf, dan siswa yang memiliki karakteristik serta kebiasaan belajar serupa dihubungkan oleh busur. Graph Convolutional Network (GCN) kemudian memprediksi nilai akhir matematika siswa (G3) sebagai permasalahan node regression.
 
@@ -13,7 +17,7 @@ UCI Student Performance, file `student-mat.csv`: 395 siswa, 33 atribut, target G
 Sumber: https://archive.ics.uci.edu/dataset/320/student+performance (DOI: 10.24432/C5TG7T).
 G1 dan G2 tidak digunakan agar prediksi tidak bergantung pada nilai periode sebelumnya.
 
-## Metode (konfigurasi final, opsi D)
+## Metode 
 1. Pembagian data 80:20 secara stratifikasi berdasarkan kelompok G3, lalu data latih dibagi lagi menjadi 252 latih internal dan 64 validasi. Total: 252 latih, 64 validasi, 79 uji.
 2. Seleksi fitur dengan Mutual Information yang dihitung hanya pada 252 data latih internal. Dipakai seluruh fitur dengan skor MI > 0 (19 fitur).
 3. Kemiripan antarsiswa dihitung dengan Weighted Gower Similarity, dengan bobot fitur dari skor MI.
