@@ -9,8 +9,7 @@ Novanna Zahrah Zahrani (23031554141)
 Setiap siswa direpresentasikan sebagai simpul dalam graf, dan siswa yang memiliki karakteristik serta kebiasaan belajar serupa dihubungkan oleh busur. Graph Convolutional Network (GCN) kemudian memprediksi nilai akhir matematika siswa (G3) sebagai permasalahan node regression.
 
 ## Pertanyaan penelitian
-1. Bagaimana Graph Neural Network dapat memanfaatkan hubungan kemiripan karakteristik dan kebiasaan belajar antarsiswa untuk memprediksi nilai akhir siswa (G3)?
-2. Apakah siswa yang memiliki kemiripan karakteristik dan kebiasaan belajar cenderung memiliki nilai akhir yang serupa?
+Bagaimana Graph Neural Network dapat memanfaatkan hubungan kemiripan karakteristik dan kebiasaan belajar antarsiswa untuk memprediksi nilai akhir siswa (G3)?
 
 ## Dataset
 UCI Student Performance, file `student-mat.csv`: 395 siswa, 33 atribut, target G3 (skala 0–20).
