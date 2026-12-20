@@ -1,0 +1,12 @@
+# Python 3.11
+# torch versi CPU diambil dari index PyTorch
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.1
+torch==2.14.1+cpu
+networkx==3.3
+gower==0.1.2
+matplotlib==3.8.2
+seaborn==0.13.2
+ipykernel
