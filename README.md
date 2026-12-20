@@ -65,7 +65,7 @@ Branch `tuning` berisi perbandingan empat opsi seleksi fitur (A–D). Opsi D dip
 Hasil resmi adalah output yang tersimpan di notebook. Menjalankan ulang di komputer atau versi library lain dapat menghasilkan angka yang sedikit berbeda.
 
 ## Anggota
-- Fherenilla Anandianus (23031554205), ketua
+- Fherenilla Anandianus (23031554205)
 - Raden Roro Azahra Tzitziliani Foulin (23031554003)
 - Fardaniyah Hazhiratul Dzauq (23031554045)
 - Novanna Zahrah Zahrani (23031554141)
