@@ -1,10 +1,6 @@
 # Prediksi Performa Akademik Siswa dengan Graph Convolutional Network
 
 Proyek Graf Sains Data, S1 Sains Data, Universitas Negeri Surabaya (kelas 2023C).
-Fherenilla Anandianus (23031554205)
-Raden Roro Azahra Tzitziliani Foulin (23031554003)
-Fardaniyah Hazhiratul Dzauq (23031554045)
-Novanna Zahrah Zahrani (23031554141) 
 
 Setiap siswa direpresentasikan sebagai simpul dalam graf, dan siswa yang memiliki karakteristik serta kebiasaan belajar serupa dihubungkan oleh busur. Graph Convolutional Network (GCN) kemudian memprediksi nilai akhir matematika siswa (G3) sebagai permasalahan node regression.
 
